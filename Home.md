@@ -1,1 +1,1 @@
-Welcome to the delgar wiki!
+Welcome to the delgar wiki! Check out the [Territories] to get started.
